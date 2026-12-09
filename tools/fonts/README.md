@@ -1,0 +1,1 @@
+Fonts used by build_paper.py, from Google Fonts. All are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org): UnifrakturMaguntia, Playfair Display, Libre Caslon Text, Amiri, IBM Plex Mono.
