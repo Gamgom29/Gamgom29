@@ -405,6 +405,46 @@ STORIES = [
 ]
 
 
+LOGOS = os.path.join(HERE, "logos")
+DARK_LOGOS = {"alkhedr-motors"}  # white logos get printed on an ink clipping
+
+
+def logo_data(slug):
+    """Returns (data_uri, width, height) for tools/logos/<slug>.svg|.png."""
+    import re
+    import struct
+    for ext, mime in (("svg", "image/svg+xml"), ("png", "image/png")):
+        path = os.path.join(LOGOS, f"{slug}.{ext}")
+        if os.path.exists(path):
+            raw = open(path, "rb").read()
+            if ext == "png":
+                w, h = struct.unpack(">II", raw[16:24])
+            else:
+                vb = re.search(rb'viewBox="([-\d.\s,]+)"', raw)
+                w, h = [float(v) for v in re.split(rb"[\s,]+", vb.group(1).strip())][2:4]
+            return f"data:{mime};base64,{base64.b64encode(raw).decode()}", w, h
+    raise FileNotFoundError(f"no logo for {slug} in {LOGOS}")
+
+
+def clipping(slug, cx, cy, i):
+    """The project's real logo, pasted into the paper like a clipping with tape on two corners."""
+    uri, lw, lh = logo_data(slug)
+    cw, ch = 330, 116
+    pad = 18
+    s = min((cw - 2 * pad) / lw, (ch - 2 * pad) / lh)
+    iw, ih = lw * s, lh * s
+    card = INK if slug in DARK_LOGOS else "#ffffff"
+    rot = (-2.2, 1.8, -1.4, 2.4, -1.9, 1.5)[i % 6]
+    tape = (f'<rect x="-24" y="-9" width="48" height="18" fill="#efe6c8" fill-opacity=".85" stroke="{RULE}" stroke-width=".6"/>')
+    return (f'<g transform="translate({cx:.1f},{cy:.1f}) rotate({rot})">'
+            f'<rect x="{-cw/2 + 5}" y="{-ch/2 + 6}" width="{cw}" height="{ch}" fill="{INK}" opacity=".18"/>'
+            f'<rect x="{-cw/2}" y="{-ch/2}" width="{cw}" height="{ch}" fill="{card}" stroke="{RULE}"/>'
+            f'<image href="{uri}" x="{-iw/2:.1f}" y="{-ih/2:.1f}" width="{iw:.1f}" height="{ih:.1f}" '
+            f'preserveAspectRatio="xMidYMid meet"/>'
+            f'<g transform="translate({-cw/2 + 8},{-ch/2 + 2}) rotate(-28)">{tape}</g>'
+            f'<g transform="translate({cw/2 - 8},{ch/2 - 2}) rotate(-28)">{tape}</g></g>')
+
+
 def stories():
     W, P = 584, 18
     inner = W - 2 * P
@@ -424,13 +464,11 @@ def stories():
                       f'<circle cx="3.5" cy="3.5" r="2.6" fill="{INK}"/></pattern>'
                       f'<pattern id="bg" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
                       f'<circle cx="3" cy="3" r="1.1" fill="{RULE}"/></pattern>'
-                      f'<clipPath id="press"><rect x="{P}" y="{P}" width="{inner}" height="{img_h}">'
-                      f'<animate attributeName="width" values="0;0;{inner}" keyTimes="0;{(0.2 + i*0.15)/(1.5 + i*0.15):.3f};1" '
-                      f'dur="{1.5 + i*0.15:.2f}s" fill="freeze"/></rect></clipPath>')
+                      f'<clipPath id="press"><rect x="{P}" y="{P}" width="{inner}" height="{img_h}"/></clipPath>')
         d.add(f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" fill="none" stroke="{INK}"/>')
         d.add(f'<rect x="{P}" y="{P}" width="{inner}" height="{img_h}" fill="{SHADE}"/>')
         d.add(f'<g clip-path="url(#press)"><rect x="{P}" y="{P}" width="{inner}" height="{img_h}" fill="url(#bg)"/>'
-              f'<g transform="translate({W/2 - 90},{P + 24})" fill="url(#ht)">{icon_path(icon)}</g></g>')
+              f'{clipping(slug, W / 2, P + img_h / 2 + 6, i)}</g>')
         d.add(f'<rect x="{P}" y="{P}" width="{inner}" height="{img_h}" fill="none" stroke="{INK}"/>')
         # "online now" tag
         d.add(f'<rect x="{P + 12}" y="{P + 12}" width="124" height="26" fill="{RED}"/>' + pulse_dot(P + 26, P + 25, 4, PAPER))
