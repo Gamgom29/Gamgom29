@@ -1,49 +1,9 @@
 <div align="center">
 
-<img src="./assets/front-page.svg" width="100%" alt="The Backend Times — Local engineer ships eight production systems in two years. Abdelrahman Gamgom, backend developer in Giza, Egypt." />
+<img align="top" src="./assets/hero.svg" width="100%" alt="عبدالرحمن جمجوم، مطوّر Full-stack من الجيزة. ببني المنتج كله، من الواجهة لحد السيرفر." /><a href="mailto:gamgom298@gmail.com"><img align="top" src="./assets/link-gmail.svg" width="25%" alt="الإيميل" /></a><a href="https://linkedin.com/in/abdelrahman-gamgom"><img align="top" src="./assets/link-linkedin.svg" width="25%" alt="LinkedIn" /></a><a href="https://x.com/gamgom_29"><img align="top" src="./assets/link-x.svg" width="25%" alt="X" /></a><a href="https://codeforces.com/profile/GAM_GOM"><img align="top" src="./assets/link-codeforces.svg" width="25%" alt="Codeforces" /></a><img align="top" src="./assets/stack.svg" width="100%" alt="أدوات بشتغل بيها: Next.js, NestJS, React, Angular, Spring Boot, PostgreSQL, Node.js, Redis, Docker, TypeScript, MongoDB, Go" /><img align="top" src="./assets/head-projects.svg" width="100%" alt="مشاريعي" /><a href="https://www.takwenapp.com/"><img align="top" src="./assets/project-takween.svg" width="50%" alt="تكوين: منصة تعليمية بحصص مباشرة" /></a><a href="https://www.alkhedrcars.com/ar"><img align="top" src="./assets/project-cars.svg" width="50%" alt="الخضر للسيارات: معرض سيارات سعودي" /></a><a href="https://www.alkhedrmotors.com/ar"><img align="top" src="./assets/project-motors.svg" width="50%" alt="الخضر موتورز: مقارنة الموديلات وحجز تجربة القيادة" /></a><a href="https://www.bsohula.com/"><img align="top" src="./assets/project-bsohula.svg" width="50%" alt="بسهولة: خدمات مدينة السادات في تطبيق واحد" /></a><a href="https://dukanabdelaziz.com/"><img align="top" src="./assets/project-dukan.svg" width="50%" alt="دكان عبدالعزيز: متجر أجهزة منزلية" /></a><a href="https://levoilestores.com/"><img align="top" src="./assets/project-levoile.svg" width="50%" alt="Le Voile: متجر أزياء محتشمة" /></a><a href="https://github.com/Gamgom29/gezira"><img align="top" src="./assets/more-gezira.svg" width="33.33%" alt="جزيرة: تطبيق مفتوح المصدر للماك" /></a><a href="https://github.com/Motager"><img align="top" src="./assets/more-motager.svg" width="33.33%" alt="Motager: منصة لإنشاء المتاجر الإلكترونية" /></a><img align="top" src="./assets/more-erp.svg" width="33.33%" alt="نظام كاشير و ERP لعميل خاص على 6 فروع" /><img align="top" src="./assets/stats.svg" width="100%" alt="أكتر من سنتين خبرة، 8 أنظمة شغّالة، 10,000 فاتورة على نظام كاشير واحد" /><img align="top" src="./assets/head-experience.svg" width="100%" alt="خبراتي" /><img align="top" src="./assets/experience.svg" width="100%" alt="BASS، عمل حر، KLEX، Menaverse" /><img align="top" src="./assets/head-activity.svg" width="100%" alt="نشاطي على GitHub" />
 
-<img src="./assets/ticker.svg" width="100%" alt="Breaking news ticker" />
+<img src="https://raw.githubusercontent.com/Gamgom29/Gamgom29/output/github-contribution-grid-snake-green.svg" width="94%" alt="مساهماتي على GitHub في آخر سنة" />
 
-<a href="mailto:gamgom298@gmail.com"><img src="https://img.shields.io/badge/Email-gamgom298%40gmail.com-1a1714?style=flat-square&labelColor=2b2722&logo=gmail&logoColor=f3eee3" alt="Email" /></a>
-<a href="https://linkedin.com/in/abdelrahman-gamgom-4a3895258/"><img src="https://img.shields.io/badge/LinkedIn-abdelrahman--gamgom-1a1714?style=flat-square&labelColor=2b2722&logo=linkedin&logoColor=f3eee3" alt="LinkedIn" /></a>
-<a href="https://codeforces.com/profile/GAM_GOM"><img src="https://img.shields.io/badge/Codeforces-GAM__GOM-1a1714?style=flat-square&labelColor=2b2722&logo=codeforces&logoColor=f3eee3" alt="Codeforces" /></a>
-<a href="https://leetcode.com/u/abdelrahmantamer298/"><img src="https://img.shields.io/badge/LeetCode-abdelrahmantamer298-1a1714?style=flat-square&labelColor=2b2722&logo=leetcode&logoColor=f3eee3" alt="LeetCode" /></a>
-<a href="https://twitter.com/gamgom_29"><img src="https://img.shields.io/badge/X-@gamgom__29-1a1714?style=flat-square&labelColor=2b2722&logo=x&logoColor=f3eee3" alt="X" /></a>
-<img src="https://komarev.com/ghpvc/?username=Gamgom29&style=flat-square&color=b3261e&label=READERS" alt="readers" />
-
-<br/><br/>
-
-<img src="./assets/section-portfolio.svg" width="100%" alt="Section B: The Portfolio" />
-
-<a href="https://www.takwenapp.com/"><img src="./assets/story-takween.svg" width="49%" alt="Takween takes the classroom live — takwenapp.com" /></a>
-<a href="https://www.alkhedrcars.com/ar"><img src="./assets/story-alkhedr-cars.svg" width="49%" alt="A dealership built part by part — alkhedrcars.com" /></a>
-
-<a href="https://www.alkhedrmotors.com/ar"><img src="./assets/story-alkhedr-motors.svg" width="49%" alt="ZX Auto arrives in the Kingdom — alkhedrmotors.com" /></a>
-<a href="https://www.bsohula.com/"><img src="./assets/story-bsohula.svg" width="49%" alt="One app for an entire city — bsohula.com" /></a>
-
-<a href="https://dukanabdelaziz.com/"><img src="./assets/story-dukan.svg" width="49%" alt="Appliances, delivered nationwide — dukanabdelaziz.com" /></a>
-<a href="https://levoilestores.com/"><img src="./assets/story-levoile.svg" width="49%" alt="Modest fashion moves online — levoilestores.com" /></a>
-
-<br/><br/>
-
-<img src="./assets/section-business.svg" width="100%" alt="Section C: Business & Sports" />
-
-<img src="./assets/business.svg" width="100%" alt="Career exchange: BASS, KLEX, Menaverse, Freelance. Sports: ICPC-USC technical instructor. Education: class of 2025, University of Sadat City." />
-
-<br/><br/>
-
-<img src="./assets/section-classifieds.svg" width="100%" alt="Section D: Classifieds" />
-
-<img src="./assets/classifieds.svg" width="100%" alt="Classifieds: backend, databases, real-time, DevOps, integrations, languages, architecture, contact" />
-
-<br/><br/>
-
-<img src="./assets/section-activity.svg" width="100%" alt="Section E: Activity Report" />
-
-<img src="https://streak-stats.demolab.com?user=Gamgom29&background=F3EEE3&border=1A1714&stroke=1A1714&ring=B3261E&fire=B3261E&currStreakNum=1A1714&sideNums=1A1714&currStreakLabel=B3261E&sideLabels=1A1714&dates=5E5648&border_radius=0" width="100%" alt="GitHub streak" />
-
-<img src="https://raw.githubusercontent.com/Gamgom29/Gamgom29/output/github-contribution-grid-snake-paper.svg" width="100%" alt="Contribution graph, eaten by a snake" />
-
-<img src="./assets/footer.svg" width="100%" alt="The Backend Times — printed in Giza" />
+<a href="mailto:gamgom298@gmail.com"><img align="top" src="./assets/footer.svg" width="100%" alt="عندك فكرة؟ خلينا نبنيها من أولها لآخرها. ابعتلي إيميل." /></a>
 
 </div>
