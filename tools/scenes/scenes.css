@@ -1,0 +1,31 @@
+.sc text{fill:#dfe8e3;font:500 12px m,sans-serif;text-anchor:start}
+.sc text.s{fill:#94a39b}.sc text.n{font-size:24px;font-weight:600}.sc text.g{fill:#2fc274;text-anchor:middle}.sc text.c{text-anchor:middle;font-size:14px}.sc text.wt{fill:#fff}
+.pn,.nd rect,.tb rect{fill:#18231e;stroke:#2d3c35}.gf,.pu,.pin,.hl{fill:#2fc274}.gc{fill:#2fc27426}
+.ch rect:first-child{fill:#22302a;stroke:#38493f}
+/* 2: لوحة التحكم */
+.gr{stroke:#25332c;fill:none}.ln{stroke:#2fc274;stroke-width:3;fill:none;stroke-dasharray:1;animation:ln 7s infinite}
+@keyframes ln{0%{stroke-dashoffset:1}38%,92%{stroke-dashoffset:0;opacity:1}to{stroke-dashoffset:0;opacity:0}}
+.ar{fill:#2fc274;animation:ar 7s infinite}@keyframes ar{0%,30%{opacity:0}48%,92%{opacity:.16}to{opacity:0}}
+.dt{fill:#fff;stroke:#2fc274;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:pop 7s infinite}@keyframes pop{0%,36%{transform:scale(0)}42%,92%{transform:scale(1)}to{transform:scale(0)}}
+.c1{animation:c1 7s infinite cubic-bezier(.2,.7,.2,1)}@keyframes c1{0%,18%{opacity:0;transform:translateY(22px)}28%,92%{opacity:1;transform:rotate(-3deg)}to{opacity:0}}
+.c2{animation:c2 7s infinite cubic-bezier(.2,.7,.2,1)}@keyframes c2{0%,40%{opacity:0;transform:translateY(24px)}50%,92%{opacity:1;transform:none}to{opacity:0}}
+.tr{fill:#38493f}.fl{fill:#2fc274;transform-box:fill-box;transform-origin:right;animation:fl 7s infinite cubic-bezier(.2,.7,.2,1)}@keyframes fl{0%,50%{transform:scaleX(.1)}72%,to{transform:scaleX(.86)}}
+/* 3: التتبّع */
+.st{stroke:#26342d;stroke-width:9;fill:none}.r0{stroke:#2fc27440;stroke-width:5;fill:none}
+.r1{stroke:#2fc274;stroke-width:5;fill:none;stroke-dasharray:1;animation:r1 8s infinite linear}@keyframes r1{0%,6%{stroke-dashoffset:1}66%,to{stroke-dashoffset:0}}
+.car{offset-path:path("M80 210H180V140H290V70H380");offset-rotate:0deg;animation:cr 8s infinite linear}@keyframes cr{0%,6%{offset-distance:0}66%,to{offset-distance:100%}}
+.hl{opacity:.25;animation:hl 1.6s infinite}@keyframes hl{to{transform:scale(1.6);opacity:0}}
+.d1{animation:d1 8s infinite}@keyframes d1{0%,64%{opacity:1}68%,to{opacity:0}}
+.d2{animation:d2 8s infinite cubic-bezier(.2,.7,.2,1)}@keyframes d2{0%,66%{opacity:0;transform:translateY(12px)}72%,97%{opacity:1;transform:none}to{opacity:0}}
+/* 4: الربط */
+.api path:not(.ptr){fill:none;stroke-width:2.5}.w1{stroke:#6aa8f7}.w2{stroke:#f2b04a}.w3{stroke:#9ad06a}.w4{stroke:#2fc274}
+.core{fill:#00823b}.pu{animation:pu 2.6s infinite ease-in;fill:#fff}@keyframes pu{0%{offset-distance:0;opacity:0}15%,80%{opacity:1}to{offset-distance:100%;opacity:0}}
+.p1{offset-path:path("M90 66C90 130 220 90 220 138")}.p2{offset-path:path("M220 66V138");animation-delay:-.9s}.p3{offset-path:path("M350 66C350 130 220 90 220 138");animation-delay:-1.8s}.p4{offset-path:path("M220 160V204");animation-delay:-1.2s}
+.b1{animation:b1 7s infinite}@keyframes b1{0%,34%{opacity:1}36%,97%{opacity:0}to{opacity:1}}
+.sp{fill:none;stroke:#fff;stroke-width:2.5;stroke-dasharray:34 18;transform-box:fill-box;transform-origin:center;animation:sp 7s infinite linear}@keyframes sp{0%,35%{opacity:0;transform:none}37%,54%{opacity:1}56%,to{opacity:0;transform:rotate(1440deg)}}
+.b2{animation:b2 7s infinite}@keyframes b2{0%,55%{opacity:0}58%,95%{opacity:1}to{opacity:0}}
+.ptr{fill:#fff;stroke:#0c1310;animation:pt 7s infinite cubic-bezier(.2,.7,.2,1)}@keyframes pt{0%{transform:translate(372px,226px)}24%,30%{transform:translate(256px,222px)}33%{transform:translate(256px,222px) scale(.8)}36%,48%{transform:translate(256px,222px)}70%,to{transform:translate(372px,226px)}}
+.lk{stroke:#3f544a;stroke-width:2;fill:none}.en text{font-weight:600;font-size:13px;text-anchor:start;direction:ltr}
+.rw rect,.rs rect{fill:#26352e}.rw rect{animation:rw 5.2s infinite}.rw rect:nth-child(2){animation-delay:1.3s}.rw rect:nth-child(3){animation-delay:2.6s}.rw rect:nth-child(4){animation-delay:3.9s}@keyframes rw{0%,18%{fill:#00823b}30%,to{fill:#26352e}}
+.rs rect{animation:rs 2.6s infinite}.rs rect:nth-child(2n){animation-delay:.3s}@keyframes rs{0%,60%{fill:#26352e}80%{fill:#2c6e4a}to{fill:#26352e}}
+.q1{offset-path:path("M170 92H215V66H262")}.q2{offset-path:path("M170 92H215V186H262")}

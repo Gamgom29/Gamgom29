@@ -1,0 +1,7 @@
+<path class="w1" d="M90 66C90 130 220 90 220 138"/><path class="w2" d="M220 66V138"/><path class="w3" d="M350 66C350 130 220 90 220 138"/><path class="w4" d="M220 160V204"/>
+<circle class="pu p1" r="5"/><circle class="pu p2" r="5"/><circle class="pu p3" r="5"/><circle class="pu p4" r="5"/>
+<g class="nd"><rect x="44" y="26" width="92" height="42" rx="13"/><rect x="174" y="26" width="92" height="42" rx="13"/><rect x="304" y="26" width="92" height="42" rx="13"/></g>
+<text x="90" y="52" class="c">Paymob</text><text x="220" y="52" class="c">Bosta</text><text x="350" y="52" class="c">Shopify</text>
+<rect x="172" y="118" width="96" height="46" rx="14" class="core"/><text x="220" y="146" class="c wt">نظامك</text>
+<g class="bt"><rect x="160" y="200" width="120" height="38" rx="12" class="core"/><text x="220" y="224" class="c wt b1">شغّل الربط</text><circle class="sp" cx="220" cy="219" r="8"/><text x="220" y="224" class="c wt b2">شغّال ✓</text></g>
+<path class="ptr" d="M0 0l20 8-8 3-3 8z"/>

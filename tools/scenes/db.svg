@@ -1,0 +1,5 @@
+<path class="lk" d="M170 92H215V66H262M170 92H215V186H262"/><circle class="pu q1" r="5"/><circle class="pu q2" r="5"/>
+<g class="tb"><rect x="30" y="48" width="140" height="164" rx="14"/><rect x="262" y="24" width="148" height="92" rx="14"/><rect x="262" y="144" width="148" height="92" rx="14"/></g>
+<g class="en"><text x="48" y="75">orders</text><text x="280" y="50">customers</text><text x="280" y="170">payments</text></g>
+<g class="rw"><rect x="44" y="90" width="112" height="22" rx="6"/><rect x="44" y="118" width="112" height="22" rx="6"/><rect x="44" y="146" width="112" height="22" rx="6"/><rect x="44" y="174" width="112" height="22" rx="6"/></g>
+<g class="rs"><rect x="276" y="62" width="120" height="16" rx="5"/><rect x="276" y="86" width="84" height="16" rx="5"/><rect x="276" y="182" width="120" height="16" rx="5"/><rect x="276" y="206" width="96" height="16" rx="5"/></g>

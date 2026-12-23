@@ -1,0 +1,6 @@
+<path class="st" d="M-10 70H450M-10 140H450M-10 210H450M80-10V270M180-10V270M290-10V270M380-10V270M-10 250L200-10"/>
+<path class="r0" d="M80 210H180V140H290V70H380"/><path class="r1" pathLength="1" d="M80 210H180V140H290V70H380"/>
+<circle cx="80" cy="210" r="7" class="gf"/><path class="pin" d="M380 72c-11-15-16-21-16-30a16 16 0 0 1 32 0c0 9-5 15-16 30z"/><circle cx="380" cy="42" r="6" fill="#101815"/>
+<g class="car"><circle r="20" class="hl"/><circle r="11" fill="#fff"/><path d="M-5-4h7l4 4v4H-5z" fill="#00823b"/></g>
+<g class="ch d1"><rect x="24" y="26" width="138" height="42" rx="12"/><circle cx="142" cy="47" r="5" fill="#f2b04a"/><text x="128" y="52" class="m">السواق في الطريق</text></g>
+<g class="ch d2"><rect x="24" y="26" width="138" height="42" rx="12"/><circle cx="142" cy="47" r="5" class="gf"/><text x="128" y="52" class="m">الطلب وصل</text></g>
